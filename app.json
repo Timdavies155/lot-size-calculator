@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Lot Size Calculator",
+    "slug": "lot-size-calculator",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "lotsizecalculator",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0b1220"
+    },
+    "android": {
+      "package": "com.timdavies.lotsizecalculator",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0b1220"
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "REPLACE_WITH_EAS_PROJECT_ID"
+      }
+    },
+    "icon": "./assets/icon.png"
+  }
+}
